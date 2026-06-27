@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Data files (too large for git)
+data/publications_*.jsonl
+data/*.zip
+
+# Keep structure files
+!data/.gitkeep
+!data/author_history.jsonl
+!data/test_applicants.jsonl
+!data/ground_truth_conflicts.json
+
+# Docker
+docker-compose.override.yml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Large files
+publications.zip
+
+# Notebooks (generated/scratch work)
+notebooks/
+
+# Migrations cache
+migrations/__pycache__/
+
+# Generated reports
+conflict_validation_report.json
+
+# Yoyo (optional - contains db credentials)
+# yoyo.ini

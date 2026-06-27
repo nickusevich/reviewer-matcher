@@ -1,0 +1,9 @@
+version: 2
+
+paths-ignore:
+  - .env
+  - docker-compose.yml
+
+matches-ignore:
+  - name: Local development credentials
+    match: localdevpassword

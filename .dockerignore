@@ -1,0 +1,33 @@
+# Git
+.git
+.gitignore
+
+# Secrets & local env (provided at runtime via docker-compose, never baked into the image)
+.env
+.env.local
+.env.production
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.benchmarks/
+
+# Large / generated data (downloaded or produced separately, mounted at runtime)
+publications.zip
+*.zip
+data/publications_*.jsonl
+conflict_validation_report.json
+
+# Notebooks & scratch work
+notebooks/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/

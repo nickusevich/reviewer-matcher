@@ -1,0 +1,2305 @@
+{
+  "description": "Real ground truth conflicts extracted from actual OpenAlex publication data",
+  "conflicts": [
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00913-z",
+      "publication_title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41588-020-00763-1",
+      "publication_title": "Large-scale association analyses identify host factors influencing human gut microbiome composition",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-8885-5104",
+      "applicant_name": "Weiqi Zhang",
+      "publication_doi": "https://doi.org/10.1016/j.gpb.2021.08.001",
+      "publication_title": "The Genome Sequence Archive Family: Toward Explosive Data Growth and Diverse Data Types",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "Beijing Institute of Genomics"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1886-4854",
+      "applicant_name": "Qiaoran Wang",
+      "publication_doi": "https://doi.org/10.1016/j.gpb.2021.08.001",
+      "publication_title": "The Genome Sequence Archive Family: Toward Explosive Data Growth and Diverse Data Types",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "Beijing Institute of Genomics"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0001-6982-8867",
+        "shared_author_name": "Ana M. Vicedo\u2010Cabrera",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41558-021-01058-x",
+      "publication_title": "The burden of heat-related mortality attributable to recent human-induced climate change",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1766-6592",
+        "shared_author_name": "Yuming Guo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1016/s2542-5196(21)00081-4",
+      "publication_title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1016/j.lanepe.2021.100208",
+      "publication_title": "Dynamics of antibody response to BNT162b2 vaccine after six months: a longitudinal prospective study",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-4032-9500",
+        "shared_author_name": "Laura J. Corbin",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41588-021-00852-9",
+      "publication_title": "The trans-ancestral genomic architecture of glycemic traits",
+      "publication_year": 2021,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.3390/w14020242",
+      "publication_title": "Review on Methylene Blue: Its Properties, Uses, Toxicity and Photodegradation",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0003-2284-5744",
+        "shared_author_name": "Jakob Grove",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-04556-w",
+      "publication_title": "Rare coding variants in ten genes confer substantial risk for schizophrenia",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0003-2284-5744",
+        "shared_author_name": "Jakob Grove",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05275-y",
+      "publication_title": "A saturated map of common genetic variants associated with human height",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41588-022-01016-z",
+      "publication_title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.5943/mycosphere/13/1/2",
+      "publication_title": "Outline of Fungi and fungus-like taxa \u2013 2021",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-5457-2376",
+        "shared_author_name": "Inga Hiiesalu",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-5457-2376",
+        "shared_author_name": "Inga Hiiesalu",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1111/geb.13487",
+      "publication_title": "Global soil microbiomes: A new frontline of biome\u2010ecology research",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1626-1171",
+        "shared_author_name": "V. G. Onipchenko",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1016/j.ppnp.2022.103948",
+      "publication_title": "Quantum gravity phenomenology at the dawn of the multi-messenger era\u2014A review",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-0220-0845",
+        "shared_author_name": "Sameer Chavan",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-0220-0845",
+        "shared_author_name": "Sameer Chavan",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41586-022-05477-4",
+      "publication_title": "Genetic diversity fuels gene discovery for tobacco and alcohol use",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-8885-5104",
+      "applicant_name": "Weiqi Zhang",
+      "publication_doi": "https://doi.org/10.1016/j.gpb.2021.12.002",
+      "publication_title": "KaKs_Calculator 3.0: Calculating Selective Pressure on Coding and Non-Coding Sequences",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "Beijing Institute of Genomics"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1886-4854",
+      "applicant_name": "Qiaoran Wang",
+      "publication_doi": "https://doi.org/10.1016/j.gpb.2021.12.002",
+      "publication_title": "KaKs_Calculator 3.0: Calculating Selective Pressure on Coding and Non-Coding Sequences",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "Beijing Institute of Genomics"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-6450-7551",
+        "shared_author_name": "Olivier F\u00e9drigo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1635-1249",
+        "shared_author_name": "Leho Tedersoo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1635-1249",
+        "shared_author_name": "Leho Tedersoo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1073/pnas.2115635118",
+      "publication_title": "The Earth BioGenome Project 2020: Starting the clock",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1002/jev2.12238",
+      "publication_title": "Identification of storage conditions stabilizing extracellular vesicles preparations",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-0220-0845",
+        "shared_author_name": "Sameer Chavan",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-9161-4694",
+        "shared_author_name": "Kristi L\u00e4ll",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1016/j.xgen.2022.100192",
+      "publication_title": "Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0001-5715-5677",
+        "shared_author_name": "Shamil Sunyaev",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0001-5715-5677",
+        "shared_author_name": "Shamil Sunyaev",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1016/j.cell.2022.06.036",
+      "publication_title": "A cross-disorder dosage sensitivity map of the human genome",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1766-6592",
+        "shared_author_name": "Yuming Guo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1161/circulationaha.122.061832",
+      "publication_title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1635-1249",
+        "shared_author_name": "Leho Tedersoo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "co-authorship",
+        "institutional"
+      ],
+      "evidence": {
+        "shared_author_orcid": "0000-0002-1635-1249",
+        "shared_author_name": "Leho Tedersoo",
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.1038/s41559-022-01756-5",
+      "publication_title": "Phylotype diversity within soil fungal functional groups drives ecosystem stability",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-1635-1249",
+      "applicant_name": "Leho Tedersoo",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2964-6011",
+      "applicant_name": "Reedik M\u00e4gi",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1982-6569",
+      "applicant_name": "T\u00f5nu Esko",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-7965-9451",
+      "applicant_name": "Hans Orru",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1501-9030",
+      "applicant_name": "Triin Laisk",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-0161-6195",
+      "applicant_name": "John Davison",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0003-1446-2284",
+      "applicant_name": "Jane Oja",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    },
+    {
+      "applicant_orcid": "0000-0002-2299-454X",
+      "applicant_name": "Sten Anslan",
+      "publication_doi": "https://doi.org/10.5194/esd-13-457-2022",
+      "publication_title": "Climate change in the Baltic Sea region: a summary",
+      "publication_year": 2022,
+      "conflict_types": [
+        "institutional"
+      ],
+      "evidence": {
+        "shared_institution": "University of Tartu"
+      }
+    }
+  ],
+  "summary": {
+    "total_conflicts": 172,
+    "applicants_with_conflicts": 10
+  }
+}
